@@ -133,16 +133,17 @@
       "id": "puzzle-9",
       "number": 9,
       "title": "Hidden until reveal day",
-      "kind": "to be announced",
-      "prize": "To be announced",
-      "opens_at": "2027-01-02T15:00:00Z",
-      "address": null,
-      "fingerprint": null,
+      "kind": "paid",
+      "prize": "$100 in BTC",
+      "entry_price": "$2",
+      "address": "bc1qvme0l9pquvm90ka959dlwmq8ykpx4w6qzsj43s",
+      "fingerprint": "ac64d2041ec7272d5937b9730f8921838bd26204215d956435ea8d469307acd6",
       "status": "upcoming",
       "answer": null,
       "salt": null,
       "winner": null,
-      "payout_txid": null
+      "payout_txid": null,
+      "opens": "After Puzzle 8 is solved (date to be announced)"
     },
     {
       "id": "puzzle-10",
