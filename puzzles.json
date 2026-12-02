@@ -113,7 +113,8 @@
       "answer": null,
       "salt": null,
       "winner": null,
-      "payout_txid": null
+      "payout_txid": null,
+      "winner_note_tx": "1d0446fafcd7d2f8b349df342c27f2f16692b3db7821cb135be58f6c1e554c96"
     },
     {
       "id": "puzzle-8",
