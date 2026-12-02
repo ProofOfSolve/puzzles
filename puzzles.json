@@ -86,17 +86,19 @@
     {
       "id": "puzzle-6",
       "number": 6,
-      "title": "Hidden until reveal day",
+      "title": "Boston, Massachusetts",
       "kind": "free",
       "prize": "About $130 in BTC",
       "opens_at": "2026-11-21T15:00:00Z",
       "address": "bc1qr9w0wdd2nqpmgdwe2x7nm82kl9aqyusnru8y2z",
       "fingerprint": "6696ec098a09b0541bcb091fafd5f903b7ea6cb70e77e60f706b5293740e2f26",
-      "status": "open",
-      "answer": null,
-      "salt": null,
-      "winner": null,
-      "payout_txid": null
+      "status": "solved",
+      "solved_at": "2026-12-02T11:13:54.272Z",
+      "answer": "meat window three island wing elevator green black blue muffin dog garden",
+      "salt": "xjzk-jfgv-bp7g-y2dq-v2zm-udyd",
+      "winner": "wog00",
+      "payout_txid": "9535d8e71402f229d7ec458afe3610ccaa6f5509caf6a0d2657147123e7817ec",
+      "maps_url": "https://www.google.com/maps/place/Boston,+MA"
     },
     {
       "id": "puzzle-7",
@@ -104,14 +106,14 @@
       "title": "Hidden until reveal day",
       "kind": "free",
       "prize": "About $50 in BTC",
+      "opens_at": "2026-12-12T15:00:00Z",
       "address": "bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6",
       "fingerprint": "186ffdc2faab03160d14d30254a29b5e9fca568993498b3195aa680afaa733b7",
       "status": "upcoming",
       "answer": null,
       "salt": null,
       "winner": null,
-      "payout_txid": null,
-      "opens": "After Puzzle 6 is solved (date to be announced)"
+      "payout_txid": null
     },
     {
       "id": "puzzle-8",
