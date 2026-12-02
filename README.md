@@ -30,8 +30,8 @@ A puzzle's place stays hidden until its answer is revealed. Click an address to 
 | 3 | Mount Vernon, Virginia | Free | [bc1qqs2f7a3n6p3s694kh8rvcyccnf4n5n733nc0ut](https://mempool.space/address/bc1qqs2f7a3n6p3s694kh8rvcyccnf4n5n733nc0ut) | **Solved** Oct 31 · [paid out](https://mempool.space/tx/728920e3007ab127496be3c568a04d7c7243fe4c754a54462bcd819e2301e317) |
 | 4 | Lafayette, Louisiana | Free | [bc1qhkzhl98n8uf59an6zgvy9287q547h2aceycrfa](https://mempool.space/address/bc1qhkzhl98n8uf59an6zgvy9287q547h2aceycrfa) | **Solved** Nov 7 · [paid out](https://mempool.space/tx/835fd988a61bf6ef75871e4cfcfe6982369796869a97a96747bc812d01392044) |
 | 5 | Orange Beach, Alabama | Free | [bc1qgzuefkmgr0x4usv5gwyyr7rk78tyz9vxjrpt0k](https://mempool.space/address/bc1qgzuefkmgr0x4usv5gwyyr7rk78tyz9vxjrpt0k) | **Solved** Nov 17 · [paid out](https://mempool.space/tx/66844d19a18392abdb9d64546619aed23db1d517547cdf0df8046a8c5257b10e) |
-| 6 | Hidden until reveal day | Free | [bc1qr9w0wdd2nqpmgdwe2x7nm82kl9aqyusnru8y2z](https://mempool.space/address/bc1qr9w0wdd2nqpmgdwe2x7nm82kl9aqyusnru8y2z) | **Open now** (since Nov 21) |
-| 7 | Hidden until reveal day | Free | [bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6](https://mempool.space/address/bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6) | After Puzzle 6 is solved |
+| 6 | Boston, Massachusetts | Free | [bc1qr9w0wdd2nqpmgdwe2x7nm82kl9aqyusnru8y2z](https://mempool.space/address/bc1qr9w0wdd2nqpmgdwe2x7nm82kl9aqyusnru8y2z) | **Solved** Dec 2 · [paid out](https://mempool.space/tx/9535d8e71402f229d7ec458afe3610ccaa6f5509caf6a0d2657147123e7817ec) |
+| 7 | Hidden until reveal day | Free | [bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6](https://mempool.space/address/bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6) | Opens Dec 12 |
 | 8 | Hidden until reveal day | Paid ($10) | [bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k](https://mempool.space/address/bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k) | After Puzzle 7 is solved |
 | 9 | Hidden until reveal day | Paid ($2) | [bc1qvme0l9pquvm90ka959dlwmq8ykpx4w6qzsj43s](https://mempool.space/address/bc1qvme0l9pquvm90ka959dlwmq8ykpx4w6qzsj43s) | After Puzzle 8 is solved |
 | 10 | Hidden until reveal day | To be announced | Posted before it opens | Opens Feb 6, 2027 |
@@ -46,7 +46,7 @@ A puzzle's place stays hidden until its answer is revealed. Click an address to 
 | 3 · Mount Vernon, Virginia | `d59268255545de753d9a4c00fb1bcdc7015e0b46fd337f5ba21a051ad89440a7` |
 | 4 · Lafayette, Louisiana | `0acb960d15fe0b59e46e4e31c6f8aa749435b9f608b479dc313481ba1fa7a924` |
 | 5 · Orange Beach, Alabama | `1c5fd6bd7a8818257aa9b1ce5865d4be60fee022e1bc7302a7c7648da534df42` |
-| 6 · Hidden until reveal day | `6696ec098a09b0541bcb091fafd5f903b7ea6cb70e77e60f706b5293740e2f26` |
+| 6 · Boston, Massachusetts | `6696ec098a09b0541bcb091fafd5f903b7ea6cb70e77e60f706b5293740e2f26` |
 | 7 · Hidden until reveal day | `186ffdc2faab03160d14d30254a29b5e9fca568993498b3195aa680afaa733b7` |
 | 8 · Hidden until reveal day | `259337789acc2e838dafb8a72906bca35fc728f3ccd5cabc883a21da735c9335` |
 | 9 · Hidden until reveal day | `ac64d2041ec7272d5937b9730f8921838bd26204215d956435ea8d469307acd6` |
@@ -143,6 +143,16 @@ Each result lists the winner's chosen name (or "Anonymous"), the solve time, the
 - **Salt:** `9png-be4w-3r6n-fbtv-kf29-cwhd`
 - **Check:** SHA-256 of the salt followed by the answer gives `1c5fd6bd7a8818257aa9b1ce5865d4be60fee022e1bc7302a7c7648da534df42`, the fingerprint posted before it opened.
 - **Every spot, with pictures:** [proofofsolve.com/puzzle?id=puzzle-5](https://proofofsolve.com/puzzle?id=puzzle-5)
+
+### 6 · Boston, Massachusetts
+
+- **Solved:** Wednesday, December 2, 2026 at 5:13:54 AM Central (11:13:54 UTC), 10 days 20 hours after it opened
+- **Winner:** wog00
+- **Payout:** [9535d8e714…3e7817ec](https://mempool.space/tx/9535d8e71402f229d7ec458afe3610ccaa6f5509caf6a0d2657147123e7817ec), 215,596 sats to the winner's wallet
+- **Answer:** `meat window three island wing elevator green black blue muffin dog garden`
+- **Salt:** `xjzk-jfgv-bp7g-y2dq-v2zm-udyd`
+- **Check:** SHA-256 of the salt followed by the answer gives `6696ec098a09b0541bcb091fafd5f903b7ea6cb70e77e60f706b5293740e2f26`, the fingerprint posted before it opened.
+- **Every spot, with pictures:** [proofofsolve.com/puzzle?id=puzzle-6](https://proofofsolve.com/puzzle?id=puzzle-6)
 
 ## Rules in short
 
