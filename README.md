@@ -10,16 +10,15 @@ This page is the public record. It lists every prize wallet and answer fingerpri
 
 ## Puzzles
 
-**Open now: Puzzle 6** (free, about $130 in bitcoin). It opened **Saturday, November 21, 2026 at 9:00 AM Central (15:00 UTC)** and is still unsolved. Its prize went up by about $75 on November 23, and it got an extra week before the next puzzle.
+**Next up: Puzzle 7** (free, about $50 in bitcoin) opens **Saturday, December 12, 2026 at 9:00 AM Central (15:00 UTC)**. Its daily hunt runs Tuesday, December 8 to Friday, December 11.
 
 **Coming up** (tentative: the next puzzle opens only after the current one is solved, so if a puzzle is still unsolved, the dates below move back):
 
-- **Puzzle 7** (free, about $50 in bitcoin) opens after Puzzle 6 is solved. Its date is announced then, and its daily hunt runs the Tuesday to Friday before it.
 - **Puzzle 8** is the first paid puzzle: $500 in bitcoin, or $1,000 if 100 people play. It opens the week after Puzzle 7, once Puzzle 7 is solved. Entries cost $10 in bitcoin, one per person, and go on sale the day Puzzle 7 opens, until 6:00 AM Central on the morning Puzzle 8 opens. Exact dates are announced then.
 - **Puzzle 9** (paid, $100 in bitcoin, $2 to enter) opens after Puzzle 8 is solved. Its date is announced then.
 - After that, puzzles open about once a month, on the first Saturday at 9:00 AM Central (15:00 UTC), tentatively **Puzzle 10 on February 6, 2027** and **Puzzle 11 on March 6, 2027**. Their prize wallets and fingerprints are added here before they open.
 
-**Done so far:** Puzzles 1 and 2 opened Saturday, October 24, 2026 at 6:00 AM Central (11:00 UTC). Puzzles 3, 4 and 5 opened on the next Saturdays at 9:00 AM Central (October 31, November 7 and November 14). Puzzles 1 to 3 carried about $125 in bitcoin each, and Puzzles 4 and 5 about $75 each. All five are solved and paid out.
+**Done so far:** Puzzles 1 and 2 opened Saturday, October 24, 2026 at 6:00 AM Central (11:00 UTC). Puzzles 3, 4 and 5 opened on the next Saturdays at 9:00 AM Central (October 31, November 7 and November 14). Puzzle 6 opened Saturday, November 21. Puzzles 1 to 3 carried about $125 in bitcoin each, Puzzles 4 and 5 about $75 each, and Puzzle 6 about $130. All six are solved and paid out.
 
 A puzzle's place stays hidden until its answer is revealed. Click an address to see its balance on the blockchain.
 
@@ -149,6 +148,7 @@ Each result lists the winner's chosen name (or "Anonymous"), the solve time, the
 - **Solved:** Wednesday, December 2, 2026 at 5:13:54 AM Central (11:13:54 UTC), 10 days 20 hours after it opened
 - **Winner:** wog00
 - **Payout:** [9535d8e714…3e7817ec](https://mempool.space/tx/9535d8e71402f229d7ec458afe3610ccaa6f5509caf6a0d2657147123e7817ec), 215,596 sats to the winner's wallet
+- **Written into Bitcoin:** [1d0446fafc…1e554c96](https://mempool.space/tx/1d0446fafcd7d2f8b349df342c27f2f16692b3db7821cb135be58f6c1e554c96), a transaction whose note records the winner
 - **Answer:** `meat window three island wing elevator green black blue muffin dog garden`
 - **Salt:** `xjzk-jfgv-bp7g-y2dq-v2zm-udyd`
 - **Check:** SHA-256 of the salt followed by the answer gives `6696ec098a09b0541bcb091fafd5f903b7ea6cb70e77e60f706b5293740e2f26`, the fingerprint posted before it opened.
