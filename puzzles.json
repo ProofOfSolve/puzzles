@@ -98,31 +98,32 @@
       "salt": "xjzk-jfgv-bp7g-y2dq-v2zm-udyd",
       "winner": "wog00",
       "payout_txid": "9535d8e71402f229d7ec458afe3610ccaa6f5509caf6a0d2657147123e7817ec",
-      "maps_url": "https://www.google.com/maps/place/Boston,+MA"
+      "maps_url": "https://www.google.com/maps/place/Boston,+MA",
+      "winner_note_tx": "1d0446fafcd7d2f8b349df342c27f2f16692b3db7821cb135be58f6c1e554c96"
     },
     {
       "id": "puzzle-7",
       "number": 7,
       "title": "Hidden until reveal day",
       "kind": "free",
-      "prize": "About $50 in BTC",
+      "prize": "0.00062 BTC (about $30 on Dec 13, 2026)",
       "opens_at": "2026-12-12T15:00:00Z",
       "address": "bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6",
       "fingerprint": "186ffdc2faab03160d14d30254a29b5e9fca568993498b3195aa680afaa733b7",
-      "status": "upcoming",
+      "status": "open",
       "answer": null,
       "salt": null,
       "winner": null,
-      "payout_txid": null,
-      "winner_note_tx": "1d0446fafcd7d2f8b349df342c27f2f16692b3db7821cb135be58f6c1e554c96"
+      "payout_txid": null
     },
     {
       "id": "puzzle-8",
       "number": 8,
       "title": "Hidden until reveal day",
       "kind": "paid",
-      "prize": "$500 in BTC · $1,000 if 100 people play",
+      "prize": "0.0076 BTC (about $365 on Dec 13, 2026) · double if 100 people play",
       "entry_price": "$10",
+      "opens_at": "2026-12-19T15:00:00Z",
       "address": "bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k",
       "fingerprint": "259337789acc2e838dafb8a72906bca35fc728f3ccd5cabc883a21da735c9335",
       "status": "upcoming",
@@ -130,23 +131,28 @@
       "salt": null,
       "winner": null,
       "payout_txid": null,
-      "opens": "After Puzzle 7 is solved (date to be announced)"
+      "firm_date": true,
+      "sales_open_at": "2026-12-06T23:00:00Z",
+      "sales_close_at": "2026-12-19T12:00:00Z"
     },
     {
       "id": "puzzle-9",
       "number": 9,
       "title": "Hidden until reveal day",
       "kind": "paid",
-      "prize": "$100 in BTC",
+      "prize": "0.0017 BTC (about $80 on Dec 13, 2026)",
       "entry_price": "$2",
+      "opens_at": "2027-01-02T15:00:00Z",
+      "firm_date": true,
+      "sales_open_at": "2026-12-13T23:00:00Z",
+      "sales_close_at": "2027-01-02T12:00:00Z",
       "address": "bc1qvme0l9pquvm90ka959dlwmq8ykpx4w6qzsj43s",
       "fingerprint": "ac64d2041ec7272d5937b9730f8921838bd26204215d956435ea8d469307acd6",
       "status": "upcoming",
       "answer": null,
       "salt": null,
       "winner": null,
-      "payout_txid": null,
-      "opens": "After Puzzle 8 is solved (date to be announced)"
+      "payout_txid": null
     },
     {
       "id": "puzzle-10",
@@ -161,7 +167,8 @@
       "answer": null,
       "salt": null,
       "winner": null,
-      "payout_txid": null
+      "payout_txid": null,
+      "firm_date": true
     },
     {
       "id": "puzzle-11",
@@ -176,7 +183,8 @@
       "answer": null,
       "salt": null,
       "winner": null,
-      "payout_txid": null
+      "payout_txid": null,
+      "firm_date": true
     }
   ]
 }

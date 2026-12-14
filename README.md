@@ -10,13 +10,15 @@ This page is the public record. It lists every prize wallet and answer fingerpri
 
 ## Puzzles
 
-**Next up: Puzzle 7** (free, about $50 in bitcoin) opens **Saturday, December 12, 2026 at 9:00 AM Central (15:00 UTC)**. Its daily hunt runs Tuesday, December 8 to Friday, December 11.
+**Open now: Puzzle 7** (free, 0.00062 BTC, about $30 as of December 13, 2026) opened **Saturday, December 12, 2026 at 9:00 AM Central (15:00 UTC)** and stays open until it's solved.
 
-**Coming up** (tentative: the next puzzle opens only after the current one is solved, so if a puzzle is still unsolved, the dates below move back):
+**Coming up.** Every puzzle opens on its posted date and time, whether or not the one before it has been solved. If an opening ever has to move, the new time goes on the puzzle's page, and entries already bought for a paid puzzle stay good for its new opening.
 
-- **Puzzle 8** is the first paid puzzle: $500 in bitcoin, or $1,000 if 100 people play. It opens the week after Puzzle 7, once Puzzle 7 is solved. Entries cost $10 in bitcoin, one per person, and go on sale the day Puzzle 7 opens, until 6:00 AM Central on the morning Puzzle 8 opens. Exact dates are announced then.
-- **Puzzle 9** (paid, $100 in bitcoin, $2 to enter) opens after Puzzle 8 is solved. Its date is announced then.
-- After that, puzzles open about once a month, on the first Saturday at 9:00 AM Central (15:00 UTC), tentatively **Puzzle 10 on February 6, 2027** and **Puzzle 11 on March 6, 2027**. Their prize wallets and fingerprints are added here before they open.
+- **Puzzle 8** is the first paid puzzle: 0.0076 BTC (about $365 as of December 13, 2026), doubled if 100 people play. It opens **Saturday, December 19, 2026 at 9:00 AM Central (15:00 UTC)**, and its daily hunt runs Tuesday, December 15 to Friday, December 18. Entries cost $10 in bitcoin, one per person, on sale from Sunday, December 6 at 5:00 PM Central until 6:00 AM Central on December 19.
+- **Puzzle 9** (paid, 0.0017 BTC, about $80 as of December 13, 2026) opens **Saturday, January 2, 2027 at 9:00 AM Central (15:00 UTC)**. Entries cost $2 in bitcoin, on sale from Sunday, December 13 at 5:00 PM Central until 6:00 AM Central on January 2.
+- From then on, a new puzzle opens on the first Saturday of each month at 9:00 AM Central (15:00 UTC): **Puzzle 10 on February 6, 2027** and **Puzzle 11 on March 6, 2027**. Their prize wallets and fingerprints are added here before they open.
+
+Prize amounts are the bitcoin in each prize wallet. Dollar figures are approximate and move with the price.
 
 **Done so far:** Puzzles 1 and 2 opened Saturday, October 24, 2026 at 6:00 AM Central (11:00 UTC). Puzzles 3, 4 and 5 opened on the next Saturdays at 9:00 AM Central (October 31, November 7 and November 14). Puzzle 6 opened Saturday, November 21. Puzzles 1 to 3 carried about $125 in bitcoin each, Puzzles 4 and 5 about $75 each, and Puzzle 6 about $130. All six are solved and paid out.
 
@@ -30,9 +32,9 @@ A puzzle's place stays hidden until its answer is revealed. Click an address to 
 | 4 | Lafayette, Louisiana | Free | [bc1qhkzhl98n8uf59an6zgvy9287q547h2aceycrfa](https://mempool.space/address/bc1qhkzhl98n8uf59an6zgvy9287q547h2aceycrfa) | **Solved** Nov 7 · [paid out](https://mempool.space/tx/835fd988a61bf6ef75871e4cfcfe6982369796869a97a96747bc812d01392044) |
 | 5 | Orange Beach, Alabama | Free | [bc1qgzuefkmgr0x4usv5gwyyr7rk78tyz9vxjrpt0k](https://mempool.space/address/bc1qgzuefkmgr0x4usv5gwyyr7rk78tyz9vxjrpt0k) | **Solved** Nov 17 · [paid out](https://mempool.space/tx/66844d19a18392abdb9d64546619aed23db1d517547cdf0df8046a8c5257b10e) |
 | 6 | Boston, Massachusetts | Free | [bc1qr9w0wdd2nqpmgdwe2x7nm82kl9aqyusnru8y2z](https://mempool.space/address/bc1qr9w0wdd2nqpmgdwe2x7nm82kl9aqyusnru8y2z) | **Solved** Dec 2 · [paid out](https://mempool.space/tx/9535d8e71402f229d7ec458afe3610ccaa6f5509caf6a0d2657147123e7817ec) |
-| 7 | Hidden until reveal day | Free | [bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6](https://mempool.space/address/bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6) | Opens Dec 12 |
-| 8 | Hidden until reveal day | Paid ($10) | [bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k](https://mempool.space/address/bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k) | After Puzzle 7 is solved |
-| 9 | Hidden until reveal day | Paid ($2) | [bc1qvme0l9pquvm90ka959dlwmq8ykpx4w6qzsj43s](https://mempool.space/address/bc1qvme0l9pquvm90ka959dlwmq8ykpx4w6qzsj43s) | After Puzzle 8 is solved |
+| 7 | Hidden until reveal day | Free | [bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6](https://mempool.space/address/bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6) | **Open** since Dec 12 |
+| 8 | Hidden until reveal day | Paid ($10) | [bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k](https://mempool.space/address/bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k) | Opens Dec 19 |
+| 9 | Hidden until reveal day | Paid ($2) | [bc1qvme0l9pquvm90ka959dlwmq8ykpx4w6qzsj43s](https://mempool.space/address/bc1qvme0l9pquvm90ka959dlwmq8ykpx4w6qzsj43s) | Opens Jan 2, 2027 |
 | 10 | Hidden until reveal day | To be announced | Posted before it opens | Opens Feb 6, 2027 |
 | 11 | Hidden until reveal day | To be announced | Posted before it opens | Opens Mar 6, 2027 |
 
