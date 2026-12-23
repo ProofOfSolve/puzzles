@@ -121,7 +121,7 @@
     {
       "id": "puzzle-8",
       "number": 8,
-      "title": "North America",
+      "title": "Hidden until reveal day",
       "kind": "paid",
       "prize": "0.0076 BTC (about $365 on Dec 13, 2026) · double if 100 people play",
       "entry_price": "$10",
@@ -135,8 +135,7 @@
       "payout_txid": null,
       "firm_date": true,
       "sales_open_at": "2026-12-06T23:00:00Z",
-      "sales_close_at": "2026-12-19T12:00:00Z",
-      "maps_url": "https://www.google.com/maps/place/North+America"
+      "sales_close_at": "2026-12-19T12:00:00Z"
     },
     {
       "id": "puzzle-9",
