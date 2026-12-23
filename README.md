@@ -33,7 +33,7 @@ A puzzle's place stays hidden until its answer is revealed. Click an address to 
 | 5 | Orange Beach, Alabama | Free | [bc1qgzuefkmgr0x4usv5gwyyr7rk78tyz9vxjrpt0k](https://mempool.space/address/bc1qgzuefkmgr0x4usv5gwyyr7rk78tyz9vxjrpt0k) | **Solved** Nov 17 · [paid out](https://mempool.space/tx/66844d19a18392abdb9d64546619aed23db1d517547cdf0df8046a8c5257b10e) |
 | 6 | Boston, Massachusetts | Free | [bc1qr9w0wdd2nqpmgdwe2x7nm82kl9aqyusnru8y2z](https://mempool.space/address/bc1qr9w0wdd2nqpmgdwe2x7nm82kl9aqyusnru8y2z) | **Solved** Dec 2 · [paid out](https://mempool.space/tx/9535d8e71402f229d7ec458afe3610ccaa6f5509caf6a0d2657147123e7817ec) |
 | 7 | Oahu, Hawaii | Free | [bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6](https://mempool.space/address/bc1qytrawhjlh2kfhzesgyj6e748l0fpekz26spvj6) | **Solved** Dec 22 · [paid out](https://mempool.space/tx/0cf9cbb69d53b0ec8be782bcc6059bd956357cf8e1373b00f0de2de438f1dab2) |
-| 8 | North America | Paid ($10) | [bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k](https://mempool.space/address/bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k) | **Open** |
+| 8 | Hidden until reveal day | Paid ($10) | [bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k](https://mempool.space/address/bc1qqn4ggckt0faqnxh835ec87h3h7vsw8hlja3k2k) | **Open** |
 | 9 | Hidden until reveal day | Paid ($2) | [bc1qvme0l9pquvm90ka959dlwmq8ykpx4w6qzsj43s](https://mempool.space/address/bc1qvme0l9pquvm90ka959dlwmq8ykpx4w6qzsj43s) | Opens Jan 2, 2027 |
 | 10 | Hidden until reveal day | To be announced | Posted before it opens | Opens Feb 6, 2027 |
 | 11 | Hidden until reveal day | To be announced | Posted before it opens | Opens Mar 6, 2027 |
@@ -49,7 +49,7 @@ A puzzle's place stays hidden until its answer is revealed. Click an address to 
 | 5 · Orange Beach, Alabama | `1c5fd6bd7a8818257aa9b1ce5865d4be60fee022e1bc7302a7c7648da534df42` |
 | 6 · Boston, Massachusetts | `6696ec098a09b0541bcb091fafd5f903b7ea6cb70e77e60f706b5293740e2f26` |
 | 7 · Oahu, Hawaii | `186ffdc2faab03160d14d30254a29b5e9fca568993498b3195aa680afaa733b7` |
-| 8 · North America | `259337789acc2e838dafb8a72906bca35fc728f3ccd5cabc883a21da735c9335` |
+| 8 · Hidden until reveal day | `259337789acc2e838dafb8a72906bca35fc728f3ccd5cabc883a21da735c9335` |
 | 9 · Hidden until reveal day | `ac64d2041ec7272d5937b9730f8921838bd26204215d956435ea8d469307acd6` |
 
 The same list is in [puzzles.json](puzzles.json), for anyone who wants to check it with code.
